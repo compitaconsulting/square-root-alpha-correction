@@ -1,4 +1,0 @@
-comparison,mean_diff,t,df,p,wins,ties
-sqrt_alpha_vs_pomp,-0.036164605,-6.627914001,89,2.54E-09,72,0
-sqrt_alpha_vs_z,-0.038436127,-6.957731837,89,5.63E-10,77,0
-sqrt_alpha_vs_kelley,-0.047519015,-7.790231815,89,1.17E-11,79,0
