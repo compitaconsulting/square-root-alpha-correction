@@ -1,0 +1,5 @@
+wrote baseline 76800
+wrote unequal_loadings 76800
+wrote floor_ceiling 76800
+wrote transient_both 76800
+wrote combined_stress 76800

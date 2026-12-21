@@ -1,0 +1,49 @@
+Mean calibration gap |cal1 - cal2| (lower = more level comparison)
+                  z_cal_gap  kelley_cal_gap  sqrt_alpha_cal_gap  sqrt_oracle_cal_gap
+condition                                                                           
+baseline              0.183           0.262               0.021                0.031
+difficulty_diff       0.199           0.301               0.026                0.038
+floor_ceiling         0.246           0.431               0.041                0.057
+small_gap             0.060           0.078               0.011                0.024
+sym_baseline          0.013           0.027               0.015                0.027
+unequal_loadings      0.163           0.239               0.021                0.031
+
+Mean sign agreement with true standing difference (higher = better)
+                  z_agree  kelley_agree  sqrt_alpha_agree  sqrt_oracle_agree
+condition                                                                   
+baseline            0.766         0.754             0.764              0.764
+difficulty_diff     0.766         0.756             0.765              0.765
+floor_ceiling       0.750         0.743             0.749              0.749
+small_gap           0.788         0.785             0.787              0.787
+sym_baseline        0.766         0.766             0.766              0.766
+unequal_loadings    0.757         0.749             0.756              0.756
+
+Mean RMSE of score difference vs true difference (lower = better)
+                  z_rmse_d  kelley_rmse_d  sqrt_alpha_rmse_d  sqrt_oracle_rmse_d
+condition                                                                       
+baseline             0.763          0.692              0.698               0.698
+difficulty_diff      0.802          0.725              0.729               0.730
+floor_ceiling        0.904          0.811              0.809               0.810
+small_gap            0.675          0.609              0.628               0.628
+sym_baseline         0.751          0.655              0.685               0.685
+unequal_loadings     0.789          0.699              0.713               0.717
+
+Share of people whose higher-on-which-instrument call differs from raw z
+                  kelley_flip_vs_z  sqrt_alpha_flip_vs_z  sqrt_oracle_flip_vs_z
+condition                                                                      
+baseline                    0.1087                0.0579                 0.0580
+difficulty_diff             0.1030                0.0523                 0.0517
+floor_ceiling               0.1108                0.0530                 0.0536
+small_gap                   0.0378                0.0189                 0.0190
+sym_baseline                0.0070                0.0034                 0.0060
+unequal_loadings            0.0973                0.0507                 0.0508
+
+Mean alpha_hat vs exact reliability of sum score (instrument 1, 2)
+                  alpha1  rtrue1  alpha2  rtrue2
+condition                                       
+baseline           0.574   0.575   0.887   0.887
+difficulty_diff    0.537   0.542   0.872   0.874
+floor_ceiling      0.441   0.447   0.831   0.836
+small_gap          0.727   0.728   0.832   0.833
+sym_baseline       0.728   0.730   0.728   0.729
+unequal_loadings   0.563   0.576   0.830   0.849

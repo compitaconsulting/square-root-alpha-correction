@@ -1,0 +1,44 @@
+rows: 120000 | cells: 240 | reps per cell: [500]
+
+=== Observed winner on calibration gap, all 240 cells ===
+observed
+sqrt    148
+z        78
+tie      14
+
+=== By scenario: mean calibration gap and observed winner counts ===
+                         z  kelley  sqrt_alpha  oracle  sqrt_wins  z_wins  ties
+scenario                                                                       
+baseline             0.089   0.138       0.025   0.042         18       3     3
+combined_stress      0.119   0.102       0.066   0.074         18       6     0
+few_items_4          0.089   0.142       0.028   0.040         18       6     0
+floor_ceiling        0.123   0.261       0.055   0.087         16       5     3
+opposite_bias        0.084   0.207       0.133   0.038          0      24     0
+stable_both          0.040   0.080       0.018   0.027         18       3     3
+three_cat            0.096   0.160       0.030   0.045         18       6     0
+transient_both       0.120   0.057       0.090   0.056         18       1     5
+transient_one_sided  0.068   0.279       0.108   0.047          6      18     0
+unequal_loadings     0.084   0.135       0.026   0.042         18       6     0
+
+=== Decision rule vs observed (cells with a decisive observed winner) ===
+decisive cells: 226 | rule correct: 224 (99.1%)
+rule misses:
+   scenario  omega1  omega2    N  rho  pred_z  pred_sq  z_gap  sqrt_gap observed rule_says
+stable_both    0.75    0.75 1000  0.7   0.001      0.0  0.006     0.006        z      sqrt
+  three_cat    0.75    0.75 1000  0.7   0.000      0.0  0.010     0.013        z      sqrt
+
+=== Sample size: share of cells where sqrt-alpha is decisively better, by N ===
+N
+100     0.600
+300     0.625
+1000    0.625
+
+=== Sign agreement (sqrt-alpha minus raw z), cell-level ===
+mean difference = -0.0006; cells decisively better (sqrt): 17; decisively worse: 79; of 240
+
+=== People reclassified vs raw z (sqrt-alpha), by reliability pair, mean over cells ===
+omega1  omega2
+0.60    0.75      0.0268
+        0.90      0.0481
+0.75    0.75      0.0067
+        0.85      0.0172

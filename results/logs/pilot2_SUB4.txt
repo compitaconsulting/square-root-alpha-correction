@@ -1,0 +1,47 @@
+Mean calibration gap |cal1 - cal2| (lower = more level comparison)
+                     z_cal_gap  kelley_cal_gap  sqrt_alpha_cal_gap  sqrt_oracle_cal_gap
+condition                                                                              
+few_items_4              0.182           0.263               0.022                0.029
+few_items_3              0.183           0.264               0.025                0.029
+two_category             0.215           0.360               0.031                0.037
+three_cat                0.197           0.304               0.024                0.034
+multidim_stable          0.048           0.121               0.030                0.014
+transient_corr           0.272           0.182               0.231                0.046
+opposite_alpha_bias      0.051           0.230               0.134                0.020
+combined_stress          0.252           0.052               0.148                0.056
+
+Mean sign agreement with true standing difference (higher = better)
+                     z_agree  kelley_agree  sqrt_alpha_agree  sqrt_oracle_agree
+condition                                                                      
+few_items_4            0.765         0.751             0.763              0.763
+few_items_3            0.763         0.746             0.758              0.758
+two_category           0.734         0.718             0.733              0.731
+three_cat              0.752         0.738             0.749              0.749
+multidim_stable        0.881         0.876             0.880              0.880
+transient_corr         0.704         0.707             0.706              0.704
+opposite_alpha_bias    0.831         0.825             0.829              0.831
+combined_stress        0.739         0.738             0.738              0.738
+
+Share of people whose call differs from raw z
+                     kelley_flip_vs_z  sqrt_alpha_flip_vs_z  sqrt_oracle_flip_vs_z
+condition                                                                         
+few_items_4                    0.1170                0.0611                 0.0621
+few_items_3                    0.1224                0.0715                 0.0681
+two_category                   0.1535                0.0544                 0.0592
+three_cat                      0.1286                0.0645                 0.0625
+multidim_stable                0.0402                0.0200                 0.0130
+transient_corr                 0.0410                0.0205                 0.0899
+opposite_alpha_bias            0.0398                0.0198                 0.0147
+combined_stress                0.0963                0.0318                 0.0896
+
+Alpha_hat, exact reliability of sum score, and alpha bias (instruments 1, 2)
+                     alpha1  rtrue1  alpha_bias1  alpha2  rtrue2  alpha_bias2
+condition                                                                    
+few_items_4           0.573   0.574       -0.002   0.883   0.884       -0.001
+few_items_3           0.570   0.573       -0.003   0.882   0.882       -0.000
+two_category          0.472   0.474       -0.002   0.816   0.814        0.001
+three_cat             0.530   0.537       -0.007   0.860   0.861       -0.001
+multidim_stable       0.787   0.857       -0.071   0.922   0.948       -0.026
+transient_corr        0.785   0.364        0.422   0.921   0.768        0.153
+opposite_alpha_bias   0.785   0.858       -0.073   0.921   0.766        0.155
+combined_stress       0.609   0.394        0.215   0.852   0.774        0.078

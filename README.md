@@ -1,6 +1,13 @@
-# Comparing Scores Across Instruments of Unequal Reliability: Code, Data, and Results
+# An Exponent Family for Cross-Instrument Score Comparison: Code, Data, and Results
 
-This repository contains the code, data, and output files for the manuscript "Comparing Scores Across Instruments of Unequal Reliability: Calibration Versus Conditional Unbiasedness." Every number in the simulation and illustration sections can be regenerated from the scripts here. Script names carry the version suffix `_SUB4`.
+This repository holds the code and output for two simulations.
+
+| Folder | Simulation | Where the manuscript reports it |
+|---|---|---|
+| `exponent_family_45k/` | Bifactor simulation of 45,000 datasets (90 conditions, 500 replications each), exponent sweep, robustness checks, and synthetic instrument pairs | Sections 3 to 5, Table 1, Figure 1, and the reverse-direction analysis in Section 6. See `exponent_family_45k/README.md`. |
+| `src/`, `results/`, `data/` (this level) | Simulation of 120,000 datasets with ordinal items, in which coefficient alpha over- or understates reliability to different degrees in the two instruments | Section 6, "Unequal Bias in Coefficient Alpha" (148 of 180 cells, the 18 opposite-bias cells, and the 12 one-sided cells come from `results/full_grid_SUB4_cell_summary.csv`) |
+
+The rest of this page documents the 120,000-dataset simulation. Its section numbers refer to a longer, separate write-up of that simulation, not to the manuscript. Script names in that simulation carry the suffix `_SUB4`.
 
 ## Requirements
 

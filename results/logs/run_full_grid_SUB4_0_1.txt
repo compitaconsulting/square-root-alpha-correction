@@ -1,0 +1,25 @@
+baseline (0.6,0.9) N=100 rho=0.3 done
+baseline (0.6,0.9) N=100 rho=0.7 done
+baseline (0.6,0.9) N=300 rho=0.3 done
+baseline (0.6,0.9) N=300 rho=0.7 done
+baseline (0.6,0.9) N=1000 rho=0.3 done
+baseline (0.6,0.9) N=1000 rho=0.7 done
+baseline (0.75,0.85) N=100 rho=0.3 done
+baseline (0.75,0.85) N=100 rho=0.7 done
+baseline (0.75,0.85) N=300 rho=0.3 done
+baseline (0.75,0.85) N=300 rho=0.7 done
+baseline (0.75,0.85) N=1000 rho=0.3 done
+baseline (0.75,0.85) N=1000 rho=0.7 done
+baseline (0.75,0.75) N=100 rho=0.3 done
+baseline (0.75,0.75) N=100 rho=0.7 done
+baseline (0.75,0.75) N=300 rho=0.3 done
+baseline (0.75,0.75) N=300 rho=0.7 done
+baseline (0.75,0.75) N=1000 rho=0.3 done
+baseline (0.75,0.75) N=1000 rho=0.7 done
+baseline (0.6,0.75) N=100 rho=0.3 done
+baseline (0.6,0.75) N=100 rho=0.7 done
+baseline (0.6,0.75) N=300 rho=0.3 done
+baseline (0.6,0.75) N=300 rho=0.7 done
+baseline (0.6,0.75) N=1000 rho=0.3 done
+baseline (0.6,0.75) N=1000 rho=0.7 done
+wrote 12000 rows

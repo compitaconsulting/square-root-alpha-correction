@@ -1,0 +1,14 @@
+            dataset           pair  raw_gap  sqrt_gap_pred  ratio  rule_favors_sqrt
+Holzinger-Swineford visual-textual   0.1487         0.0062 0.0417              True
+Holzinger-Swineford   visual-speed   0.0385         0.0001 0.0018              True
+Holzinger-Swineford  textual-speed   0.1102         0.0063 0.0569              True
+                bfi            A-C   0.0126         0.0101 0.8063              True
+                bfi            A-E   0.0286         0.0117 0.4099              True
+                bfi           A-ES   0.0578         0.0102 0.1772              True
+                bfi            A-O   0.0665         0.0013 0.0189              True
+                bfi            C-E   0.0161         0.0016 0.0993              True
+                bfi           C-ES   0.0452         0.0001 0.0020              True
+                bfi            C-O   0.0790         0.0089 0.1124              True
+                bfi           E-ES   0.0291         0.0015 0.0515              True
+                bfi            E-O   0.0951         0.0105 0.1102              True
+                bfi           ES-O   0.1242         0.0090 0.0723              True

@@ -1,0 +1,96 @@
+
+=== calibration: mean over regions of |mean D|, by scenario (N=1000, pair .60/.90, average over rho) ===
+score             raw_z  kelley  sqrt_alpha  sqrt_exact
+scenario                                               
+baseline          0.189   0.129       0.003       0.003
+combined_stress   0.122   0.016       0.037       0.022
+floor_ceiling     0.133   0.083       0.038       0.038
+transient_both    0.253   0.063       0.147       0.007
+unequal_loadings  0.167   0.105       0.010       0.011
+--- same, N=300 ---
+score             raw_z  kelley  sqrt_alpha  sqrt_exact
+scenario                                               
+baseline          0.187   0.128       0.003       0.003
+combined_stress   0.122   0.019       0.034       0.017
+floor_ceiling     0.133   0.086       0.036       0.037
+transient_both    0.256   0.065       0.150       0.006
+unequal_loadings  0.166   0.106       0.012       0.011
+--- pair .75/.85, N=1000 ---
+score             raw_z  kelley  sqrt_alpha  sqrt_exact
+scenario                                               
+baseline          0.061   0.047       0.002       0.003
+combined_stress   0.073   0.020       0.035       0.022
+floor_ceiling     0.088   0.031       0.027       0.027
+transient_both    0.086   0.018       0.049       0.002
+unequal_loadings  0.063   0.043       0.007       0.006
+--- signed mean D by region, pair .60/.90, N=1000 (avg over rho) ---
+region                       15-50%  50-85%  bottom 15%  top 15%
+scenario         score                                          
+baseline         kelley      -0.054   0.071      -0.190    0.201
+                 raw_z        0.077  -0.099       0.280   -0.300
+                 sqrt_alpha  -0.001   0.001       0.004   -0.005
+                 sqrt_exact  -0.001   0.001       0.004   -0.006
+combined_stress  kelley      -0.010   0.025      -0.012      NaN
+                 raw_z        0.161  -0.126       0.080      NaN
+                 sqrt_alpha   0.065  -0.033       0.011      NaN
+                 sqrt_exact   0.032   0.009      -0.026      NaN
+floor_ceiling    kelley      -0.078   0.035      -0.138      NaN
+                 raw_z        0.227  -0.073       0.100      NaN
+                 sqrt_alpha   0.045   0.000      -0.068      NaN
+                 sqrt_exact   0.045  -0.000      -0.066      NaN
+transient_both   kelley       0.019  -0.029       0.102   -0.100
+                 raw_z        0.100  -0.129       0.384   -0.398
+                 sqrt_alpha   0.055  -0.073       0.228   -0.233
+                 sqrt_exact  -0.008   0.005       0.011   -0.004
+unequal_loadings kelley      -0.029   0.043      -0.164    0.182
+                 raw_z        0.079  -0.101       0.236   -0.252
+                 sqrt_alpha   0.013  -0.014      -0.005    0.009
+                 sqrt_exact   0.012  -0.013      -0.007    0.011
+
+=== conditional: mean over regions of |mean D|, by scenario (N=1000, pair .60/.90, average over rho) ===
+score             raw_z  sqrt_alpha  disatten_alpha  disatten_exact
+scenario                                                           
+baseline          0.187       0.317           0.003           0.003
+combined_stress   0.239       0.333           0.096           0.004
+floor_ceiling     0.247       0.392           0.005           0.006
+transient_both    0.251       0.308           0.179           0.003
+unequal_loadings  0.164       0.273           0.002           0.002
+--- same, N=300 ---
+score             raw_z  sqrt_alpha  disatten_alpha  disatten_exact
+scenario                                                           
+baseline          0.186       0.315           0.005           0.004
+combined_stress   0.241       0.337           0.094           0.005
+floor_ceiling     0.245       0.394           0.012           0.007
+transient_both    0.250       0.307           0.178           0.007
+unequal_loadings  0.164       0.273           0.005           0.003
+--- pair .75/.85, N=1000 ---
+score             raw_z  sqrt_alpha  disatten_alpha  disatten_exact
+scenario                                                           
+baseline          0.061       0.107           0.001           0.002
+combined_stress   0.139       0.220           0.043           0.004
+floor_ceiling     0.126       0.228           0.003           0.003
+transient_both    0.085       0.108           0.057           0.003
+unequal_loadings  0.062       0.108           0.002           0.003
+--- signed mean D by region, pair .60/.90, N=1000 (avg over rho) ---
+region                           15-50%  50-85%  bottom 15%  top 15%
+scenario         score                                              
+baseline         disatten_alpha  -0.001   0.002       0.002   -0.004
+                 disatten_exact  -0.001   0.001       0.003   -0.005
+                 raw_z            0.086  -0.086       0.288   -0.288
+                 sqrt_alpha       0.147  -0.147       0.488   -0.487
+combined_stress  disatten_alpha   0.073  -0.019       0.083   -0.210
+                 disatten_exact  -0.000   0.002      -0.005    0.002
+                 raw_z            0.197  -0.032       0.171   -0.556
+                 sqrt_alpha       0.287  -0.033       0.209   -0.803
+floor_ceiling    disatten_alpha   0.001   0.002      -0.002   -0.005
+                 disatten_exact   0.001   0.000       0.002   -0.006
+                 raw_z            0.192  -0.039       0.200   -0.557
+                 sqrt_alpha       0.318  -0.054       0.290   -0.907
+transient_both   disatten_alpha   0.084  -0.083       0.275   -0.276
+                 disatten_exact   0.000   0.000       0.002   -0.004
+                 raw_z            0.117  -0.116       0.386   -0.387
+                 sqrt_alpha       0.142  -0.141       0.473   -0.475
+unequal_loadings disatten_alpha  -0.002  -0.001       0.004    0.003
+                 disatten_exact  -0.003  -0.000       0.004    0.003
+                 raw_z            0.075  -0.077       0.256   -0.250
+                 sqrt_alpha       0.124  -0.126       0.423   -0.419

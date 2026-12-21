@@ -1,0 +1,20 @@
+                           z_cal_gap  kelley_cal_gap  sqrt_alpha_cal_gap  sqrt_oracle_cal_gap  diff_bias  alpha_bias1  alpha_bias2  sqrt_beats_z
+scenario   pair      frac                                                                                                                       
+B_opposite large_gap 0.0       0.184           0.262               0.021                0.028     -0.004       -0.004        0.000          True
+                     0.1       0.121           0.246               0.037                0.028     -0.065       -0.028        0.037          True
+                     0.2       0.066           0.233               0.066                0.026     -0.109       -0.041        0.068         False
+                     0.3       0.022           0.225               0.089                0.024     -0.149       -0.054        0.095         False
+                     0.4       0.018           0.227               0.113                0.021     -0.189       -0.061        0.128         False
+                     0.5       0.050           0.230               0.133                0.020     -0.228       -0.073        0.155         False
+                     0.6       0.080           0.232               0.151                0.020     -0.260       -0.081        0.180         False
+           small_gap 0.0       0.060           0.076               0.011                0.021      0.000        0.001        0.001          True
+                     0.1       0.017           0.105               0.038                0.022     -0.062       -0.013        0.049         False
+                     0.2       0.025           0.132               0.073                0.022     -0.121       -0.021        0.100         False
+                     0.3       0.058           0.156               0.103                0.022     -0.173       -0.038        0.135         False
+                     0.4       0.093           0.179               0.133                0.022     -0.219       -0.044        0.175         False
+                     0.5       0.123           0.200               0.159                0.022     -0.262       -0.052        0.210         False
+                     0.6       0.154           0.223               0.187                0.022     -0.312       -0.063        0.249         False
+
+Crossover: smallest swept frac at which sqrt_alpha gap >= raw z gap
+        B_opposite  large_gap: frac = 0.2 (differential alpha bias = -0.109)
+        B_opposite  small_gap: frac = 0.1 (differential alpha bias = -0.062)

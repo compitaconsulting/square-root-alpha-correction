@@ -1,0 +1,40 @@
+Check 1: max |Levine-type mapping - disattenuated difference| over all reps = 1.78e-15
+
+Calibration gap |slope(zT on c)_1 - _2| (0 = calibrated alike)
+                   z_cal_gap  kelley_cal_gap  sqrt_r_cal_gap  disatten_cal_gap
+rho omega1 omega2                                                             
+0.5 0.60   0.90        0.185           0.254           0.022             0.312
+    0.75   0.85        0.059           0.079           0.018             0.106
+1.0 0.60   0.90        0.184           0.254           0.022             0.312
+    0.75   0.85        0.060           0.076           0.017             0.105
+
+Conditional-unbiasedness gap |slope(c on zT)_1 - _2| (0 = equity-type property)
+                   z_cond_gap  kelley_cond_gap  sqrt_r_cond_gap  disatten_cond_gap
+rho omega1 omega2                                                                 
+0.5 0.60   0.90         0.185            0.399            0.312              0.022
+    0.75   0.85         0.059            0.140            0.106              0.018
+1.0 0.60   0.90         0.184            0.399            0.312              0.022
+    0.75   0.85         0.060            0.138            0.105              0.017
+
+Agreement of "who is higher" with true standing
+                   z_agree  kelley_agree  sqrt_r_agree  disatten_agree
+rho omega1 omega2                                                     
+0.5 0.60   0.90      0.772         0.760         0.770           0.761
+    0.75   0.85      0.796         0.794         0.796           0.795
+1.0 0.60   0.90      0.564         0.645         0.603           0.525
+    0.75   0.85      0.524         0.548         0.536           0.512
+
+Correlation of score difference with true standing difference
+                   z_corr_diff  kelley_corr_diff  sqrt_r_corr_diff  disatten_corr_diff
+rho omega1 omega2                                                                     
+0.5 0.60   0.90          0.750             0.734             0.750               0.732
+    0.75   0.85          0.801             0.798             0.800               0.799
+1.0 0.60   0.90          0.104             0.095             0.102               0.099
+    0.75   0.85          0.046             0.046             0.046               0.046
+
+Share of people whose "higher" call differs between sqrt_r and disattenuated
+rho  omega1  omega2
+0.5  0.60    0.90      0.1113
+     0.75    0.85      0.0380
+1.0  0.60    0.90      0.1846
+     0.75    0.85      0.0698
