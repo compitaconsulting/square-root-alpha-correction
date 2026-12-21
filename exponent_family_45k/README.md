@@ -17,6 +17,7 @@ python verify_kelley_mechanism.py
 python reproduce_revision_figures.py
 python robustness_checks.py
 python test_comparison_real_data.py
+python extended_validity_grid.py      # Appendix simulation (about 30 seconds)
 ```
 
 Every simulated dataset is generated from a fixed seed (`BASE_SEED` in `study1_data_generator.py`). A rerun matched the archived `comparison_grid_results.csv` to within 5e-8, the rounding of the archived values, and reproduced every figure listed below.
@@ -35,10 +36,12 @@ Every simulated dataset is generated from a fixed seed (`BASE_SEED` in `study1_d
 | Section 4.4, check 4 (conditions with rho from .30 to .70) | `reproduce_revision_figures.py` | Console |
 | Section 4.5 (literature-calibrated synthetic pairs) | `test_comparison_real_data.py` | Console |
 | Section 6 (reverse regression direction) | `reproduce_revision_figures.py` | Console |
+| Appendix (instruments that differ in validity as well as reliability; 36,000 datasets) | `extended_validity_grid.py` | `extended_validity_results.csv`, `extended_validity_condition_means.csv`, console |
 
 ## Data files
 
 - `comparison_grid_results.csv`: one row per replication (45,000 rows), with each method's correlation with g, slope, slope ratio, and log absolute ratio for both instruments.
 - `comparison_condition_level_means.csv`: the 90 condition-level means used for the paired tests.
 - `comparison_significance_results.csv`: paired t-tests of the square-root-alpha score against each alternative.
+- `extended_validity_results.csv` and `extended_validity_condition_means.csv`: the Appendix simulation, one row per replication and one row per condition.
 - `Synthetic_Dataset_Study0.xlsx`: the reconstructed instrument pairs (N = 2,000 per pair) used in Section 4.5. The values are simulated from published means, standard deviations, and correlations and are not respondent data; the README sheet in the workbook lists the sources.
